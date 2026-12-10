@@ -17,6 +17,7 @@
       "description": "Automerge routine updates to the UBI OpenJDK build and runtime images",
       "matchManagers": ["dockerfile"],
       "matchDatasources": ["docker"],
+      "prHourlyLimit": 6,
       "matchFileNames": ["Containerfile"],
       "matchPackageNames": [
         "registry.access.redhat.com/ubi9/openjdk-17",
